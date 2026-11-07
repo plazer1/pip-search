@@ -3,7 +3,7 @@
 **`pip search`, restored.** pip removed its built-in search command years ago; this project brings it back as a small, single-dependency Python tool — `pip-search-fix` — that searches PyPI from the command line with colorized, hyperlinked, ranked results, plus optional shell functions that make plain `pip search …` work again in Fish, Bash, and Zsh.
 
 ![Python](https://img.shields.io/badge/python-%3E%3D3.8-3776ab)
-![Version](https://img.shields.io/badge/version-1.0.0-555555)
+![Version](https://img.shields.io/badge/version-1.0.1-555555)
 ![PyPI](https://img.shields.io/badge/PyPI-pip--search--fix-3775a9)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Branch](https://img.shields.io/badge/branch-master-555555)
@@ -38,7 +38,7 @@
 
 | Area | Detail |
 | --- | --- |
-| **Package** | `pip-search-fix` 1.0.0 — on [PyPI](https://pypi.org/project/pip-search-fix/) and installable from this repository |
+| **Package** | `pip-search-fix` 1.0.1 — on [PyPI](https://pypi.org/project/pip-search-fix/) and installable from this repository |
 | **Commands** | `pip-search-fix` and the short alias `psf` (identical entry point) |
 | **What it does** | Searches PyPI package names, ranks the matches using package summaries, and prints the latest version and a short description for each result |
 | **Data sources** | The PyPI simple index (`https://pypi.org/simple/`) and the PyPI JSON API (`https://pypi.org/pypi/<package>/json`) — no API key, no account |
@@ -118,7 +118,7 @@ There is no `tests/` directory in the repository (pytest is configured in `pypro
 pip install pip-search-fix
 ```
 
-Version 1.0.0 is published on PyPI as a wheel and a source distribution.
+Version 1.0.1 is published on PyPI as a wheel and a source distribution. It is a documentation release — the code is unchanged from 1.0.0; it exists to ship this README to PyPI.
 
 ### Option B — With uv
 
@@ -282,7 +282,7 @@ There is **no configuration file, no environment variable, and no settings store
 | Key | Value | Meaning |
 | --- | --- | --- |
 | `project.name` | `pip-search-fix` | Distribution name on PyPI |
-| `project.version` | `1.0.0` | Current release; the `release` script tags this value |
+| `project.version` | `1.0.1` | Current release; the `release` script tags this value |
 | `project.requires-python` | `>=3.8` | Minimum Python |
 | `project.dependencies` | `requests>=2.25.0` | The only runtime dependency |
 | `project.scripts` | `pip-search-fix`, `psf` → `pip_search_fix.main:main` | The two installed commands |
@@ -364,8 +364,8 @@ pip install -e ".[dev]"
 
 ## License
 
-MIT License — see [LICENSE](LICENSE). Copyright (c) 2025 @readwithai.
+MIT License — see [LICENSE](https://github.com/ManiacBoy777/pip-search/blob/master/LICENSE). Copyright (c) 2025 @readwithai.
 
 ---
 
-*Public repository — personal project. Last verified end to end: 2026-11-06 (America/Phoenix) — repository audited at `master` commit `589ad4b` (file tree, `pip_search_fix/main.py`, shell functions, `pyproject.toml`, and the PyPI publish workflow read in full), and `pip-search-fix` 1.0.0 confirmed live on PyPI (wheel and source distribution).*
+*Public repository — personal project. Last verified end to end: 2026-11-06 (America/Phoenix) — repository audited at `master` (file tree, `pip_search_fix/main.py`, shell functions, `pyproject.toml`, and the PyPI publish workflow read in full). Release 1.0.1 is documentation-only: code unchanged from 1.0.0, published to carry this README to PyPI.*
