@@ -4,11 +4,15 @@ Simple PyPI package search tool with enhanced styling and hyperlinking.
 Usage: pip-search-fix <search_terms...> [-n COUNT]
 """
 
-import sys
-import requests
-import re
 import argparse
 from concurrent.futures import ThreadPoolExecutor, as_completed
+import re
+import sys
+
+import requests
+
+import colorama
+
 
 # ANSI escape codes for styling
 BLUE = "\033[94m"
@@ -16,6 +20,7 @@ GREEN = "\033[92m"
 YELLOW = "\033[93m"
 BOLD = "\033[1m"
 RESET = "\033[0m"
+
 
 def create_hyperlink(text, url):
     """Create a terminal hyperlink if supported"""
@@ -184,4 +189,6 @@ Examples:
         print(f"{YELLOW}No packages found.{RESET}")
 
 if __name__ == "__main__":
+    colorama.init()
     main()
+
